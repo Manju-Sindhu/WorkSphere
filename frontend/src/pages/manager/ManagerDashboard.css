@@ -1,0 +1,345 @@
+
+.manager-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  color: #172033;
+}
+
+.manager-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.manager-eyebrow {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.manager-header h1 {
+  font-size: 27px;
+  margin: 7px 0;
+  font-weight: 750;
+}
+
+.manager-header p,
+.manager-section-heading p {
+  color: #8993a5;
+  font-size: 13px;
+  margin: 0;
+}
+
+.manager-create-btn {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 17px;
+  background: #315cf5;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.manager-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.manager-stat-card,
+.manager-project-card,
+.manager-panel {
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 13px;
+  padding: 20px;
+}
+
+.manager-stat-icon,
+.manager-project-icon,
+.manager-team-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+}
+
+.manager-stat-icon.blue,
+.manager-team-icon.blue {
+  color: #315cf5;
+  background: #edf2ff;
+}
+
+.manager-stat-icon.purple {
+  color: #8656d8;
+  background: #f3edff;
+}
+
+.manager-stat-icon.orange,
+.manager-team-icon.orange {
+  color: #e99a25;
+  background: #fff5e6;
+}
+
+.manager-stat-icon.green,
+.manager-team-icon.green {
+  color: #169b69;
+  background: #e8f8f0;
+}
+
+.manager-team-icon.red {
+  color: #dc5151;
+  background: #fff0f0;
+}
+
+.manager-stat-card h3 {
+  color: #778195;
+  font-size: 13px;
+  margin: 15px 0 5px;
+}
+
+.manager-stat-card h2 {
+  font-size: 27px;
+  margin: 0 0 5px;
+}
+
+.manager-stat-card p {
+  color: #929bad;
+  font-size: 11px;
+  margin: 0;
+}
+
+.manager-section {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.manager-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.manager-section-heading h2 {
+  font-size: 18px;
+  margin: 0 0 5px;
+}
+
+.manager-section-heading button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  color: #315cf5;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.manager-project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.manager-project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.manager-project-icon {
+  color: #315cf5;
+  background: #edf2ff;
+}
+
+.manager-status {
+  color: #bc7a1d;
+  background: #fff5e6;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.manager-status.completed {
+  color: #169b69;
+  background: #e8f8f0;
+}
+
+.manager-project-card h3 {
+  font-size: 15px;
+  margin: 17px 0;
+}
+
+.manager-project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  color: #8993a5;
+  font-size: 11px;
+}
+
+.manager-project-meta span,
+.manager-task-info p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.manager-progress-heading {
+  display: flex;
+  justify-content: space-between;
+  margin: 18px 0 8px;
+  font-size: 11px;
+  color: #8993a5;
+}
+
+.manager-progress-heading strong {
+  color: #315cf5;
+}
+
+.manager-progress-track {
+  height: 7px;
+  background: #edf0f5;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.manager-progress-fill {
+  height: 100%;
+  background: #315cf5;
+  border-radius: 20px;
+}
+
+.manager-bottom-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 18px;
+}
+
+.manager-panel {
+  min-width: 0;
+}
+
+.manager-task-list {
+  margin-top: 15px;
+}
+
+.manager-task-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 17px 0;
+  border-bottom: 1px solid #f0f2f6;
+}
+
+.manager-task-row:last-child {
+  border-bottom: none;
+}
+
+.manager-task-info h4,
+.manager-team-item h4 {
+  font-size: 13px;
+  margin: 0 0 7px;
+}
+
+.manager-task-info p,
+.manager-team-item p {
+  color: #929bad;
+  font-size: 11px;
+  margin: 5px 0;
+}
+
+.manager-task-labels {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 7px;
+}
+
+.priority,
+.task-status {
+  font-size: 10px;
+  padding: 5px 8px;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+.priority.high {
+  color: #d34a4a;
+  background: #fff0f0;
+}
+
+.priority.medium {
+  color: #b67b1b;
+  background: #fff5e6;
+}
+
+.task-status {
+  color: #315cf5;
+  background: #edf2ff;
+}
+
+.manager-team-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px 0;
+  border-bottom: 1px solid #f0f2f6;
+}
+
+.manager-team-item:last-child {
+  border-bottom: none;
+}
+
+.manager-team-item > div:nth-child(2) {
+  flex: 1;
+}
+
+.manager-team-item strong {
+  font-size: 17px;
+}
+
+@media (max-width: 1100px) {
+  .manager-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .manager-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .manager-project-grid,
+  .manager-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .manager-task-row {
+    flex-direction: column;
+  }
+
+  .manager-task-labels {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@media (max-width: 430px) {
+  .manager-stats {
+    grid-template-columns: 1fr;
+  }
+}

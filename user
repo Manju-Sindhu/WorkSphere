@@ -1,0 +1,76 @@
+. Kaun login karega aur kiski kya responsibility hogi?
+Ye project ka sabse important part hai: Role-Based Access Control (RBAC).
+
+Isme 3 main roles honge.
+
+
+1. ADMIN – Full control
+
+Admin poore organization ko manage karega.
+- Saare projects dekh sakta hai.
+- Managers aur employees add kar sakta hai.
+- Kisi ko bhi project assign kar sakta hai.
+- Roles aur permissions manage karega.
+- Saare reports dekh sakta hai.
+- Users ko deactivate kar sakta hai.
+
+
+
+
+2. MANAGER – Team control
+
+Manager apni assigned team aur projects manage karega.
+- Apne projects create/manage karega.
+- Employees ko tasks assign karega.
+- Task ki priority aur deadline set karega.
+- Task progress monitor karega.
+- Apne projects ki reports dekhega.
+- Employee ka work review karega.
+
+
+
+
+3. EMPLOYEE – Assigned work
+
+Employee ko sirf uske assigned work par access milega.
+- Apne assigned projects/tasks dekhega.
+- Task ki details dekh sakta hai.
+- Task status update karega.
+- Work complete hone par Done karega.
+- Apne tasks ki deadlines dekhega.
+- Manager ko progress report karega.
+Employee ko dusre employees ke private tasks ya admin settings ka access nahi hona chahiye.
+
+
+
+Permission table
+Ye recommended authorization design hai:
+Feature	Admin	Manager	Employee
+Dashboard	All	Own team	Own work
+View projects	All	Assigned	Assigned
+Create project	Yes	Yes	No
+Delete project	Yes	Own projects	No
+Create task	Yes	Yes	No
+Assign task	Yes	Yes	No
+Update task status	Yes	Yes	Own tasks
+Manage users	Yes	No	No
+Manage roles	Yes	No	No
+All reports	Yes	No	No
+Own task reports	Yes	Yes	Yes
+Example:
+
+Manager Rahul ek project create karta hai: Website Development.
+
+Uske andar 5 tasks hain. Rahul 5 employees ko alag-alag tasks assign karta hai.
+- Employee 1: Login page
+- Employee 2: Dashboard
+- Employee 3: API development
+- Employee 4: Database design
+- Employee 5: Testing
+Ab sabhi employees apne account se login karenge aur assigned tasks hi dekhenge.
+3. Frontend mein kahan kya use karna hai?
+Tumhare React project mein ye file sabse important hai:
+
+frontend/src/App.jsx
+
+Isme login, sidebar, dashboard, projects, tasks, Kanban, team aur reports ke components hain.

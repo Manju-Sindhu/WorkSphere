@@ -1,0 +1,116 @@
+
+.all-users-page {
+  padding: 28px;
+  color: #1e293b;
+}
+
+.all-users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.all-users-header h2 {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.all-users-header p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.refresh-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.refresh-btn:hover {
+  background: #1d4ed8;
+}
+
+.users-table-container {
+  background: white;
+  border-radius: 12px;
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.users-table th {
+  background: #f8fafc;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 16px;
+  text-align: left;
+}
+
+.users-table td {
+  padding: 16px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.users-table tr:hover {
+  background: #f8fafc;
+}
+
+.user-role {
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+.user-status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.user-status.active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.user-status.inactive {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.users-loading,
+.users-error,
+.no-users {
+  padding: 25px;
+  text-align: center;
+  color: #64748b;
+}
+
+.users-error {
+  color: #dc2626;
+}
+
+@media (max-width: 768px) {
+  .all-users-page {
+    padding: 16px;
+  }
+
+  .all-users-header h2 {
+    font-size: 22px;
+  }
+}

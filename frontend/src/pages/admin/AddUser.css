@@ -1,0 +1,70 @@
+
+.add-user-page {
+  padding: 28px;
+  color: #1e293b;
+}
+
+.add-user-header {
+  margin-bottom: 25px;
+}
+
+.add-user-header h2 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.add-user-header p {
+  color: #64748b;
+}
+
+.add-user-form {
+  max-width: 600px;
+  background: white;
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.add-user-form label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.add-user-form input,
+.add-user-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+}
+
+.add-user-form input:focus,
+.add-user-form select:focus {
+  border-color: #2563eb;
+}
+
+.add-user-form button {
+  margin-top: 15px;
+  padding: 13px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-user-form button:hover {
+  background: #1d4ed8;
+}
+
+.add-user-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
